@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 27.2.1//EN
+N:Mateus;Aldair-Yasin;;;
+FN:Aldair-Yasin Mateus
+EMAIL;type=INTERNET;type=pref:a.mateus@hs-osnabrueck.de
+TEL;type=pref:0541 9693781
+X-ADDRESSING-GRAMMAR;type=pref:eyJwcm9ub3VucyI6W3sibW9ycGhvbG9neSI6eyJncmFtbWF0aWNhbENhc2UiOiJub21pbmF0aXZlIn0sInByb25vdW4iOiJlciJ9LHsibW9ycGhvbG9neSI6eyJncmFtbWF0aWNhbENhc2UiOiJnZW5pdGl2ZSJ9LCJwcm9ub3VuIjoic2VpbiJ9LHsibW9ycGhvbG9neSI6eyJncmFtbWF0aWNhbENhc2UiOiJkYXRpdmUifSwicHJvbm91biI6ImlobSJ9LHsibW9ycGhvbG9neSI6eyJncmFtbWF0aWNhbENhc2UiOiJhY2N1c2F0aXZlIn0sInByb25vdW4iOiJpaG4ifV0sImxhbmd1YWdlIjoiZGUifQ==
+ADR;type=pref:;;Caprivistraße 30a;Osnabrück;Niedersachsen;49076;Deutschland
+item1.ADR;type=WORK:;;Albrechtstraße 30;Osnabrück;Niedersachsen;49076;Deutschland
+item1.X-ABADR:DE
+item1.X-APPLE-SUBADMINISTRATIVEAREA:Osnabrück
+X-SOCIALPROFILE;type=linkedin:http://www.linkedin.com/in/Aldair-Yasin%20Mateus
+item2.URL;type=pref:https://www.hs-osnabrueck.de/aldair-yasin-mateus-msc/
+item2.X-ABLabel:_$!<HomePage>!$_
+END:VCARD
